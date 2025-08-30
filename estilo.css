@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  margin: 0;
+}
+
+.logo {
+  width: 500px;       
+  display: block;     
+  margin: 20px auto;  
+}
+
+.card-logo {
+  width: 90px;          /* tamaño del logo */
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;  /* centra y agrega espacio abajo */
+}
+
+p {
+  margin: 10px 0 30px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 180px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+}
+
+button {
+  background: #3498db;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+button:hover:not(:disabled) {
+  background: #2980b9;
+}
+
+button:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+/*------------------------------------*/
+
+/* Estilos para login */
+.login-container {
+  max-width: 350px;
+  margin: 100px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-container h1 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.login-container label {
+  display: block;
+  margin-top: 15px;
+  text-align: left;
+  font-weight: bold;
+}
+
+.login-container input {
+  width: 325px;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-container button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #3498db;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.login-container button:hover {
+  background: #2980b9;
+}
